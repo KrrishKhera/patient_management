@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.pms.controller.DeletePatientController"
+            stylesheets="@style.css">
+
+    <center>
+        <VBox alignment="CENTER" spacing="20" styleClass="card">
+
+            <Label text="Delete Patient" styleClass="title"/>
+
+            <HBox spacing="10" alignment="CENTER">
+                <Label text="Patient ID:"/>
+                <TextField fx:id="patientIdField" promptText="Enter Patient ID"/>
+            </HBox>
+
+            <HBox spacing="15" alignment="CENTER">
+                <Button text="Delete" onAction="#handleDelete"/>
+                <Button text="Back" styleClass="secondary-button" onAction="#goBack"/>
+            </HBox>
+
+        </VBox>
+    </center>
+</BorderPane>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.pms.controller.DashboardController"
+            stylesheets="@style.css">
+
+    <top>
+        <HBox alignment="CENTER" style="-fx-padding: 25;">
+            <Label text="Patient Management System" styleClass="title"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox alignment="CENTER" spacing="20">
+            <Button text="Add Patient" prefWidth="220" onAction="#goToAddPatient"/>
+            <Button text="View Patients" prefWidth="220" onAction="#goToViewPatients"/>
+            <Button text="Delete Patient" prefWidth="220" onAction="#goToDeletePatient"/>
+
+            <Button text="Logout" prefWidth="220" onAction="#logout"/>
+        </VBox>
+    </center>
+
+</BorderPane>

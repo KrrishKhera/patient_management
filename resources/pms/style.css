@@ -1,0 +1,73 @@
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-background-color: linear-gradient(to bottom right, #eef2f7, #d9e2ec);
+}
+
+/* Center card */
+.card {
+    -fx-background-color: white;
+    -fx-padding: 30;
+    -fx-spacing: 18;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 20, 0, 0, 8);
+}
+
+.title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.text-field, .password-field {
+    -fx-pref-width: 220px;
+}
+
+.button {
+    -fx-background-color: #4a90e2;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-background-radius: 6;
+    -fx-padding: 6 14;
+}
+
+.button:hover {
+    -fx-background-color: #357abd;
+}
+/* Input fields */
+.text-field, .password-field {
+    -fx-pref-width: 240px;
+    -fx-background-color: #f7f9fc;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: transparent;
+    -fx-padding: 8 12;
+    -fx-font-size: 14px;
+}
+
+/* When user clicks inside */
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #4a90e2;
+    -fx-border-width: 2;
+    -fx-background-color: white;
+}
+.title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.button {
+    -fx-background-color: #4a90e2;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-background-radius: 8;
+    -fx-padding: 8 16;
+}
+
+.button:hover {
+    -fx-background-color: #357abd;
+}
+.text-area {
+    -fx-pref-width: 220;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #d0d7de;
+}
