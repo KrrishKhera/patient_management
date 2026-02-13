@@ -1,7 +1,9 @@
 package com.pms.controller;
 
+import com.pms.dao.PatientDAO;
 import javafx.fxml.FXML;
 import javafx.scene.control.TextField;
+import javafx.scene.control.Alert;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
@@ -14,11 +16,34 @@ public class DeletePatientController {
     @FXML
     private TextField patientIdField;
 
+    private PatientDAO patientDAO = new PatientDAO(); //  backend connection
+
     @FXML
     private void handleDelete() {
-        String id = patientIdField.getText();
-        System.out.println("Delete Patient with ID: " + id);
-        patientIdField.clear();
+        try {
+            int id = Integer.parseInt(patientIdField.getText());
+
+            //  Call DAO to delete from database
+            patientDAO.deletePatient(id);
+
+            Alert alert = new Alert(Alert.AlertType.INFORMATION);
+            alert.setTitle("Success");
+            alert.setHeaderText(null);
+            alert.setContentText("Patient deleted successfully!");
+            alert.showAndWait();
+
+            patientIdField.clear();
+
+        } catch (NumberFormatException e) {
+            Alert alert = new Alert(Alert.AlertType.ERROR);
+            alert.setContentText("Please enter a valid numeric Patient ID.");
+            alert.showAndWait();
+        } catch (Exception e) {
+            e.printStackTrace();
+            Alert alert = new Alert(Alert.AlertType.ERROR);
+            alert.setContentText("Error deleting patient.");
+            alert.showAndWait();
+        }
     }
 
     @FXML

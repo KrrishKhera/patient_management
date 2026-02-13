@@ -12,11 +12,14 @@
 
         <Label text="Patient List" styleClass="title"/>
 
-        <TableView fx:id="patientTable" prefHeight="300" prefWidth="400">
+        <TableView fx:id="patientTable" prefHeight="350" prefWidth="650">
             <columns>
-                <TableColumn text="ID" prefWidth="100"/>
-                <TableColumn text="Name" prefWidth="150"/>
-                <TableColumn text="Age" prefWidth="100"/>
+                <TableColumn fx:id="idCol" text="ID" prefWidth="60"/>
+                <TableColumn fx:id="nameCol" text="Name" prefWidth="140"/>
+                <TableColumn fx:id="ageCol" text="Age" prefWidth="70"/>
+                <TableColumn fx:id="genderCol" text="Gender" prefWidth="100"/>
+                <TableColumn fx:id="diagCol" text="Diagnosis" prefWidth="170"/>
+                <TableColumn fx:id="contactCol" text="Contact" prefWidth="120"/>
             </columns>
         </TableView>
 

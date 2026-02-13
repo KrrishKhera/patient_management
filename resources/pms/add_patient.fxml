@@ -14,30 +14,26 @@
 
             <GridPane hgap="15" vgap="15" alignment="CENTER">
 
-                <Label text="Patient ID:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
-                <TextField fx:id="idField" promptText="Enter patient ID"
+                <Label text="Name:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="nameField" promptText="Enter full name"
                            GridPane.rowIndex="0" GridPane.columnIndex="1"/>
 
-                <Label text="Name:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
-                <TextField fx:id="nameField" promptText="Enter full name"
+                <Label text="Age:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="ageField" promptText="Enter age"
                            GridPane.rowIndex="1" GridPane.columnIndex="1"/>
 
-                <Label text="Age:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
-                <TextField fx:id="ageField" promptText="Enter age"
-                           GridPane.rowIndex="2" GridPane.columnIndex="1"/>
-
-                <Label text="Gender:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                <Label text="Gender:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
                 <ComboBox fx:id="genderBox" promptText="Select gender"
-                          GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+                          GridPane.rowIndex="2" GridPane.columnIndex="1"/>
 
-                <Label text="Diagnosis:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                <Label text="Diagnosis:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
                 <TextArea fx:id="diagnosisArea" promptText="Enter diagnosis details"
                           prefRowCount="3"
-                          GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+                          GridPane.rowIndex="3" GridPane.columnIndex="1"/>
 
-                <Label text="Contact:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                <Label text="Contact:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
                 <TextField fx:id="contactField" promptText="Phone or email"
-                           GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+                           GridPane.rowIndex="4" GridPane.columnIndex="1"/>
 
             </GridPane>
 

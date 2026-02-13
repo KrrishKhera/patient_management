@@ -1,22 +1,25 @@
 package com.pms.controller;
 
-import javafx.fxml.FXML;
-import javafx.scene.control.*;
+import com.pms.dao.PatientDAO;
+import com.pms.model.Patient;
 import javafx.event.ActionEvent;
+import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.Node;
+import javafx.scene.control.*;
 import javafx.stage.Stage;
 
 public class AddPatientController {
 
-    @FXML private TextField idField;
     @FXML private TextField nameField;
     @FXML private TextField ageField;
     @FXML private ComboBox<String> genderBox;
     @FXML private TextArea diagnosisArea;
     @FXML private TextField contactField;
+
+    private PatientDAO patientDAO = new PatientDAO();
 
     @FXML
     public void initialize() {
@@ -25,28 +28,33 @@ public class AddPatientController {
 
     @FXML
     private void handleAddPatient() {
-        String id = idField.getText();
-        String name = nameField.getText();
-        String age = ageField.getText();
-        String gender = genderBox.getValue();
-        String diagnosis = diagnosisArea.getText();
-        String contact = contactField.getText();
+        try {
+            String name = nameField.getText();
+            int age = Integer.parseInt(ageField.getText());
+            String gender = genderBox.getValue();
+            String diagnosis = diagnosisArea.getText();
+            String contact = contactField.getText();
 
-        System.out.println("Patient Added:");
-        System.out.println("ID: " + id);
-        System.out.println("Name: " + name);
-        System.out.println("Age: " + age);
-        System.out.println("Gender: " + gender);
-        System.out.println("Diagnosis: " + diagnosis);
-        System.out.println("Contact: " + contact);
+            Patient patient = new Patient(name, age, gender, diagnosis, contact);
+            patientDAO.insertPatient(patient); // 🔥 SAVE TO DATABASE
 
-        Alert alert = new Alert(Alert.AlertType.INFORMATION);
-        alert.setTitle("Success");
-        alert.setHeaderText(null);
-        alert.setContentText("Patient added successfully!");
-        alert.showAndWait();
+            Alert alert = new Alert(Alert.AlertType.INFORMATION);
+            alert.setTitle("Success");
+            alert.setHeaderText(null);
+            alert.setContentText("Patient added successfully!");
+            alert.showAndWait();
 
-        idField.clear();
+            clearFields();
+
+        } catch (Exception e) {
+            e.printStackTrace();
+            Alert alert = new Alert(Alert.AlertType.ERROR);
+            alert.setContentText("Error adding patient. Please check inputs.");
+            alert.showAndWait();
+        }
+    }
+
+    private void clearFields() {
         nameField.clear();
         ageField.clear();
         genderBox.setValue(null);
