@@ -36,6 +36,8 @@ public class AddPatientController {
             String contact = contactField.getText();
 
             Patient patient = new Patient(name, age, gender, diagnosis, contact);
+            System.out.println("Add button clicked");
+
             patientDAO.insertPatient(patient); // 🔥 SAVE TO DATABASE
 
             Alert alert = new Alert(Alert.AlertType.INFORMATION);

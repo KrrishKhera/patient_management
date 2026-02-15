@@ -14,41 +14,43 @@
         <CLASSES />
         <JAVADOC />
         <SOURCES>
-          <root url="file://$MODULE_DIR$/../../../javafx-sdk-25.0.2" />
+          <root url="file:///Users/../javafx-sdk-25.0.2" />
         </SOURCES>
-        <jarDirectory url="file://$MODULE_DIR$/../../../javafx-sdk-25.0.2" recursive="false" type="SOURCES" />
+        <jarDirectory url="file:///Users/../javafx-sdk-25.0.2" recursive="false" type="SOURCES" />
       </library>
     </orderEntry>
     <orderEntry type="module-library" exported="">
       <library>
         <CLASSES>
-          <root url="file://$MODULE_DIR$/../../../javafx-sdk-25.0.2/lib" />
+          <root url="file:///Users/../javafx-sdk-25.0.2/lib" />
         </CLASSES>
         <JAVADOC />
         <SOURCES />
-        <jarDirectory url="file://$MODULE_DIR$/../../../javafx-sdk-25.0.2/lib" recursive="false" />
+        <jarDirectory url="file:///Users/../javafx-sdk-25.0.2/lib" recursive="false" />
       </library>
     </orderEntry>
     <orderEntry type="module-library" exported="">
       <library>
         <CLASSES>
-          <root url="file://$MODULE_DIR$/../../../mysql-connector-j-9.6.0" />
+          <root url="file:///Users/../mysql-connector-j-9.6.0" />
         </CLASSES>
         <JAVADOC />
         <SOURCES>
-          <root url="file://$MODULE_DIR$/../../../mysql-connector-j-9.6.0/src/build/java" />
-          <root url="file://$MODULE_DIR$/../../../mysql-connector-j-9.6.0/src/demo/java" />
-          <root url="file://$MODULE_DIR$/../../../mysql-connector-j-9.6.0/src/generated/java" />
-          <root url="file://$MODULE_DIR$/../../../mysql-connector-j-9.6.0/src/legacy/java" />
-          <root url="file://$MODULE_DIR$/../../../mysql-connector-j-9.6.0/src/main/core-api/java" />
-          <root url="file://$MODULE_DIR$/../../../mysql-connector-j-9.6.0/src/main/core-impl/java" />
-          <root url="file://$MODULE_DIR$/../../../mysql-connector-j-9.6.0/src/main/protocol-impl/java" />
-          <root url="file://$MODULE_DIR$/../../../mysql-connector-j-9.6.0/src/main/user-api/java" />
-          <root url="file://$MODULE_DIR$/../../../mysql-connector-j-9.6.0/src/main/user-impl/java" />
-          <root url="file://$MODULE_DIR$/../../../mysql-connector-j-9.6.0/src/test/java" />
+          <root url="file:///Users/../mysql-connector-j-9.6.0/src/build/java" />
+          <root url="file:///Users/../mysql-connector-j-9.6.0/src/demo/java" />
+          <root url="file:///Users/../mysql-connector-j-9.6.0/src/generated/java" />
+          <root url="file:///Users/../mysql-connector-j-9.6.0/src/legacy/java" />
+          <root url="file:///Users/../mysql-connector-j-9.6.0/src/main/core-api/java" />
+          <root url="file:///Users/../mysql-connector-j-9.6.0/src/main/core-impl/java" />
+          <root url="file:///Users/../mysql-connector-j-9.6.0/src/main/protocol-impl/java" />
+          <root url="file:///Users/../mysql-connector-j-9.6.0/src/main/user-api/java" />
+          <root url="file:///Users/../mysql-connector-j-9.6.0/src/main/user-impl/java" />
+          <root url="file:///Users/../mysql-connector-j-9.6.0/src/test/java" />
         </SOURCES>
-        <jarDirectory url="file://$MODULE_DIR$/../../../mysql-connector-j-9.6.0" recursive="false" />
+        <jarDirectory url="file:///Users/../mysql-connector-j-9.6.0" recursive="false" />
       </library>
     </orderEntry>
+    <orderEntry type="library" exported="" name="mysql-connector-j-9.6.0" level="project" />
+    <orderEntry type="library" name="mysql-connector-j-9.6.0" level="project" />
   </component>
 </module>

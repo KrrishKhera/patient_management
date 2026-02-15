@@ -6,9 +6,9 @@ import java.sql.SQLException;
 
 public class DBConnection {
 
-    private static final String URL = "jdbc:mysql://localhost:3306/trail";
+    private static final String URL = "jdbc:mysql://localhost:3306/hospital";
     private static final String USER = "root";
-    private static final String PASSWORD = "Aryan@19"; // change if yours is different
+    private static final String PASSWORD = "your_password_here"; // change if yours is different
 
     public static Connection getConnection() {
         Connection conn = null;
