@@ -24,15 +24,23 @@ public class DeletePatientController {
             int id = Integer.parseInt(patientIdField.getText());
 
             //  Call DAO to delete from database
-            patientDAO.deletePatient(id);
+            boolean success = patientDAO.deletePatient(id);
 
-            Alert alert = new Alert(Alert.AlertType.INFORMATION);
-            alert.setTitle("Success");
-            alert.setHeaderText(null);
-            alert.setContentText("Patient deleted successfully!");
-            alert.showAndWait();
+            if (success) {
+                Alert alert = new Alert(Alert.AlertType.INFORMATION);
+                alert.setTitle("Success");
+                alert.setHeaderText(null);
+                alert.setContentText("Patient deleted successfully!");
+                alert.showAndWait();
 
-            patientIdField.clear();
+                patientIdField.clear();
+            } else {
+                Alert alert = new Alert(Alert.AlertType.ERROR);
+                alert.setTitle("Error");
+                alert.setHeaderText(null);
+                alert.setContentText("No patient found with that ID!");
+                alert.showAndWait();
+            }
 
         } catch (NumberFormatException e) {
             Alert alert = new Alert(Alert.AlertType.ERROR);

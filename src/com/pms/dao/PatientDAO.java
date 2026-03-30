@@ -56,7 +56,7 @@ public class PatientDAO {
         return patients;
     }
 
-    public void deletePatient(int id) {
+    public boolean deletePatient(int id) {
         String sql = "DELETE FROM patients WHERE patient_id = ?";
 
         try (Connection conn = DBConnection.getConnection();
@@ -65,14 +65,11 @@ public class PatientDAO {
             stmt.setInt(1, id);
             int rows = stmt.executeUpdate();
 
-            if (rows > 0) {
-                System.out.println("Patient deleted successfully");
-            } else {
-                System.out.println("No patient found with that ID.");
-            }
+            return rows > 0; // ✅ key fix
 
         } catch (Exception e) {
             e.printStackTrace();
+            return false;
         }
     }
 
